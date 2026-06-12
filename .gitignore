@@ -1,0 +1,42 @@
+## Ignore Visual Studio / Rider artifacts
+.vs/
+.idea/
+*.user
+*.suo
+*.rsuser
+
+## Build outputs
+bin/
+obj/
+out/
+
+## Packages
+packages/
+*.nupkg
+
+## Logs
+logs/
+*.log
+
+## Environment / secrets (never commit these)
+.env
+.env.*
+appsettings.Production.json
+appsettings.Secrets.json
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Test results
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+## NuGet
+.nuget/
+
+## Rider
+*.DotSettings.user

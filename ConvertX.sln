@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{5ABF3776-53AF-42D9-9B99-BEB73DF390EA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConvertX.Api", "src\ConvertX.Api\ConvertX.Api.csproj", "{F56C7BEB-649D-49D7-A12E-CAB06D339B47}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{032FE0E5-53CF-4A31-8C92-DAECE7AB242A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConvertX.Api.Tests", "tests\ConvertX.Api.Tests\ConvertX.Api.Tests.csproj", "{05C2A40C-3E8C-4A0F-985E-F9599AB0EEBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F56C7BEB-649D-49D7-A12E-CAB06D339B47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F56C7BEB-649D-49D7-A12E-CAB06D339B47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F56C7BEB-649D-49D7-A12E-CAB06D339B47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F56C7BEB-649D-49D7-A12E-CAB06D339B47}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05C2A40C-3E8C-4A0F-985E-F9599AB0EEBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05C2A40C-3E8C-4A0F-985E-F9599AB0EEBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05C2A40C-3E8C-4A0F-985E-F9599AB0EEBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05C2A40C-3E8C-4A0F-985E-F9599AB0EEBD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F56C7BEB-649D-49D7-A12E-CAB06D339B47} = {5ABF3776-53AF-42D9-9B99-BEB73DF390EA}
+		{05C2A40C-3E8C-4A0F-985E-F9599AB0EEBD} = {032FE0E5-53CF-4A31-8C92-DAECE7AB242A}
+	EndGlobalSection
+EndGlobal
